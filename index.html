@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Portfolio</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<header>
+    <nav>
+        <div class="logo">MyPortfolio</div>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<canvas id="starBg"></canvas>
+
+<!-- HOME -->
+<section id="home" class="hero">
+    <div class="hero-left">
+        <h1 class="hero-name">Lastra Carl A.</h1>
+        <p class="subtitle">Bachelor of Science in Computer Science | Studying to be a Web Designer</p>
+        <p class="subtitle">Purok-7 Diatagon, Lianga, Surigao Del Sur</p>
+        <div class="social-icons">
+            <a href="https://www.facebook.com/share/1GoP3rXqm7/"><i class="fab fa-facebook-f"></i></a>
+            <a href="https://www.instagram.com/invites/contact/"><i class="fab fa-instagram"></i></a>
+            <a href="https://www.tiktok.com/@carll28_?_r=1&_t=ZS-94Nj3droUdA"><i class="fab fa-tiktok"></i></a>
+        </div>
+    </div>
+    <div class="hero-right">
+        <img src="Profile.jpg" class="profile-img" alt="Profile">
+    </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="reveal">
+    <h1 class="highlight">About Me</h1>
+    <div class="glass">
+        I’m a Computer Science Student passionate about web design and creating websites that look good. 
+        I continue to improve my skills and knowledge every day to grow as a designer in the future.
+    </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects" class="reveal">
+    <h1 class="highlight">Projects</h1>
+    <div class="projects">
+
+         <div class="project-box card" data-project="artapp">
+            <img src="Art-App.png" alt="Art Appreciation">
+            <h3>Art Appreciation</h3>
+        </div>
+
+        <!--STUDFORM JAVA-->
+        <div class="project-box card" data-project="studform">
+            <img src="StudForm.java.png" alt="StudForm.Java">
+            <h3>StudForm.Java</h3>
+        </div>
+
+        <!-- 2WD Smart Robot Car -->
+        <div class="project-box card" data-project="robot">
+            <img src="robot.1.jpg" alt="2WD Smart Robot Car">
+            <h3>2WD Smart Robot Car</h3>
+        </div>
+
+        <div class="project-box video-project"> 
+            <video controls>
+                <source src="TRAFFYX_BAKITDMOKOHINABOL.mp4" type="video/mp4">
+            </video>
+            <h3>Traffyx</h3>
+        </div>
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="reveal">
+    <h1 class="highlight">Contacts</h1>
+    <div class="contact-box">
+        <div class="contact-item">Email: calastra@email.com</div>
+        <div class="contact-item">Contact: 09125225133</div>
+    </div>
+</section>
+
+<footer>
+    © 2026 LASTRA, CARL | Portfolio
+</footer>
+
+<!-- MODAL -->
+<div class="modal" id="projectModal">
+    <div class="modal-box">
+        <span class="close" id="closeModal">&times;</span>
+        <div class="modal-images" id="modalImages">
+            <!-- Images dynamically added here -->
+        </div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
